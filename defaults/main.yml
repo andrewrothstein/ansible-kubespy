@@ -1,8 +1,10 @@
 ---
 # defaults file for kubespy
-kubespy_ver: 0.6.2
+kubespy_ver: 0.6.3
 kubespy_mirror: https://github.com/pulumi/kubespy/releases/download
 kubespy_arch_map:
+  aarch64: arm64
+  arm64: arm64
   x86_64: amd64
 kubespy_parent_install_dir: /usr/local
 kubespy_checksums:
@@ -22,3 +24,15 @@ kubespy_checksums:
     linux-amd64: sha256:08631639ef1cd8371cdec37eb53dcf4e55ae97ffcd2f808b37609f82a42c6f1c
     # https://github.com/pulumi/kubespy/releases/download/v0.6.2/kubespy-v0.6.2-windows-amd64.tar.gz
     windows-amd64: sha256:1f2e129d21a034aa34e786a6597701d4d7a4df8654901df6f4101c8cd2fcb1a8
+  # https://github.com/pulumi/kubespy/releases/download/v0.6.3/checksums.txt
+  '0.6.3':
+    # https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-darwin-amd64.tar.gz
+    darwin-amd64: sha256:dad45380fd487c7dff63d06ed5860ff66e497832fd67d28f02500d1f639b81d8
+    # https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:5d666133e0c8ac654ba593bb738a60465e0e33488511dd57c616c5570dc11ff3
+    # https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-linux-amd64.tar.gz
+    linux-amd64: sha256:a1e9a38fd9afddeaec6c5c992aee8cb9ddaeabf9d6f122241754426a79d9b86e
+    # https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-linux-arm64.tar.gz
+    linux-arm64: sha256:f5ce81c121637b6bbf090f1b62641cb906d7284444ba1bd9e66ab8942717c5d0
+    # https://github.com/pulumi/kubespy/releases/download/v0.6.3/kubespy-v0.6.3-windows-amd64.tar.gz
+    windows-amd64: sha256:3a3b266808b15aea79b9a71666a743d90dd976ef17ce12b9feee9e5c303d3a7f

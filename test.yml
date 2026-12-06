@@ -1,10 +1,13 @@
 ---
-- hosts: all
+- name: Testing andrewrothstein.kubespy
+  hosts: all
   roles:
     - role: '{{ playbook_dir }}'
   tasks:
-    - command: /usr/local/bin/kubespy version
+    - name: Executing 'kubespy version'
+      ansible.builtin.command: /usr/local/bin/kubespy version
+      changed_when: false
       register: kubespy_test_output
-    - name: kubespy version
-      debug:
+    - name: Output from 'kubespy version'
+      ansible.builtin.debug:
         msg: '{{ kubespy_test_output.stdout }}'
